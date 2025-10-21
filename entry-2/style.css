@@ -1,0 +1,43 @@
+/* hw: at import rule and add CSS for your html heree */
+
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double+Ink:wght@100..900&family=Funnel+Display:wght@300..800&family=Rubik+Pixels&display=swap');
+
+@import url("https://use.typekit.net/biy0oxu.css");
+
+html{
+  color:white;
+background-color: black;
+}
+
+h1 {
+   font-family: "Rubik Pixels", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 70px;
+}
+
+h2 {
+font-family: "argent-pixel-cf", sans-serif;
+font-weight: 400;
+font-style: normal;
+  font-size: 30px;
+}
+
+p, ul {
+  font-family: "argent-pixel-cf", sans-serif;
+font-weight: 400;
+font-style: normal;
+  font-size: 12px;
+}
+
+strong {
+  font-family: "argent-pixel-cf", sans-serif;
+font-weight: 4000;
+font-style: normal;
+  font-size: 18px;
+}
+
+img{
+  width: 50%
+}
+
