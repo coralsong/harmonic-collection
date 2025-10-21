@@ -1,0 +1,131 @@
+html {
+  background-color: black;
+}
+
+/* .container > div {
+  width: 50%;
+  margin: 5px;
+  padding: 10px;
+  text-align: start;
+} */
+
+nav {
+  background-color: black;
+  color: white;
+  border-style: dashed;
+  border-width: medium;
+}
+
+#navigation-text {
+  display: flex;
+  height: 10px;
+  flex-align: row;
+  align-items: center;
+  margin: 5px;
+  padding: 10px;
+  justify-content: space-around;
+}
+
+aside {
+  float: left;
+  background-color: black;
+  color: white;
+  border-style: dashed;
+  border-width: medium;
+  height: 550px;
+  width: 200px;
+  margin: 10px;
+}
+
+aside ul{ 
+  list-style-type: none;
+  padding: 0;
+}
+
+#aside-text {
+  margin: 5px;
+  padding: 5px;
+}
+
+article {
+  float: left;
+  background-color: black;
+  color: white;
+  margin: 10px;
+  height: 550px;
+  width: 535px;
+}
+
+#article-text {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 0px;
+  padding: 0px;
+  justify-content: space-between;
+}
+
+/*got help from css library to clear float!*/
+section::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+footer {
+  background-color: black;
+  color: white;
+  border-style: dashed;
+  border-width: medium;
+}
+
+#footer-text {
+  display: flex;
+  height: 10px;
+  flex-align: center;
+  align-items: center;
+  margin: 5px;
+  padding: 10px;
+  justify-content: space-between;
+}
+
+
+
+
+
+
+
+h1 {
+  border-style: dashed;
+  border-width: medium;
+  margin-top: 0px;
+  margin-right: 0px;
+  margin-left: 0px;
+  margin-bottom: 15px;
+  padding: 90px;
+  align-items: center;
+}
+
+h2 {
+  font-size: 14px;
+  border-style: hidden;
+  margin: 10px;
+}
+
+h3,ul {
+  font-size: 12px;
+  border-style: hidden;
+  margin: 10px;
+}
+
+
+
+/* element.style {
+  color: black;
+    pointer-events: auto;
+} */
+/* .ascii-text {
+  font-size: 4px;
+  line-height: 4px; */
+/*   font-family: 
+} */
